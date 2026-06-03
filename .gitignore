@@ -1,0 +1,20 @@
+# secrets
+.env
+.env.local
+
+# python
+__pycache__/
+*.pyc
+
+# generated media (clips, audio, images, builds)
+*.mp4
+*.webm
+*.mp3
+*.m4a
+*.png
+*.jpg
+*.jpeg
+/build/
+/out/
+
+.DS_Store
